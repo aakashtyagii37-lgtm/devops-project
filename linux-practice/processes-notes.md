@@ -1,0 +1,3 @@
+- ps aux lists processes, kill stops one, kill -9 forces it
+- top shows CPU and memory
+- systemctl controls services on a real server
