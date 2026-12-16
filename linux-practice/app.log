@@ -1,0 +1,6 @@
+INFO app started
+INFO user login ok
+ERROR database connection failed
+INFO user login ok
+ERROR disk almost full
+WARN memory high
