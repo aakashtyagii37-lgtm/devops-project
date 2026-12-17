@@ -5,7 +5,7 @@ date
 USAGE=$(df / --output=pcent | tail -1 | tr -dc '0-9')
 echo "Disk usage: $USAGE%"
 
-if [ "$USAGE" -gt 40 ]; then
+if [ "$USAGE" -gt 50 ]; then
   echo "WARNING: disk is almost full!"
 else
   echo "Disk is OK"
