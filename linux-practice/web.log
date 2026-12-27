@@ -1,0 +1,6 @@
+10.0.0.1 GET /home 200
+10.0.0.2 GET /login 200
+10.0.0.1 GET /admin 404
+10.0.0.3 GET /home 200
+10.0.0.2 GET /admin 404
+10.0.0.1 GET /home 500
